@@ -1,0 +1,55 @@
+SMOKE controlDict: endTime=0.005, writeInterval=0.001
+DECOMPOSE_EXIT=0
+RUN_EXIT=0
+--- fatal/nan ---
+surfaceFieldValue inflowFlow read:
+--- model active ---
+    Selecting RAS turbulence model kOmegaSST
+Using LTS
+--- last residuals / Courant ---
+smoothSolver:  Solving for e, Initial residual = 2.45489625084902e-06, Final residual = 4.08533299892594e-15, No Iterations 1
+smoothSolver:  Solving for omega, Initial residual = 3.90273999492711e-07, Final residual = 7.06276299349206e-14, No Iterations 1
+smoothSolver:  Solving for k, Initial residual = 3.91096340905507e-07, Final residual = 5.5905618579934e-14, No Iterations 1
+ExecutionTime = 122.813195 s  ClockTime = 124 s
+Time = 0.004997s
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 4.53259379162956e-06, Final residual = 2.04775478390367e-18, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.26403482172593e-06, Final residual = 1.58266146161634e-18, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 4.27292758364775e-05, Final residual = 1.20244291056544e-14, No Iterations 1
+smoothSolver:  Solving for e, Initial residual = 2.45481599498887e-06, Final residual = 4.00986233963221e-15, No Iterations 1
+smoothSolver:  Solving for omega, Initial residual = 3.90215341889444e-07, Final residual = 7.06184058624019e-14, No Iterations 1
+smoothSolver:  Solving for k, Initial residual = 3.91046315255052e-07, Final residual = 5.58873662769752e-14, No Iterations 1
+ExecutionTime = 122.838016 s  ClockTime = 124 s
+Time = 0.004998s
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 4.53148190703458e-06, Final residual = 1.92120808438755e-18, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.26373967471413e-06, Final residual = 1.81055581410162e-18, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 4.5306759078573e-05, Final residual = 1.08731400512664e-14, No Iterations 1
+smoothSolver:  Solving for e, Initial residual = 2.45473525397179e-06, Final residual = 4.37178684158435e-15, No Iterations 1
+smoothSolver:  Solving for omega, Initial residual = 3.90156585872378e-07, Final residual = 7.06088595155599e-14, No Iterations 1
+smoothSolver:  Solving for k, Initial residual = 3.90996363116898e-07, Final residual = 5.58684959803115e-14, No Iterations 1
+ExecutionTime = 122.862563 s  ClockTime = 124 s
+Time = 0.004999s
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 4.53037030900254e-06, Final residual = 2.061083288007e-18, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.26344480651626e-06, Final residual = 1.4336064637044e-18, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 4.29304717121124e-05, Final residual = 1.05162793980563e-14, No Iterations 1
+smoothSolver:  Solving for e, Initial residual = 2.454654026757e-06, Final residual = 3.31754200089397e-15, No Iterations 1
+smoothSolver:  Solving for omega, Initial residual = 3.90097731461648e-07, Final residual = 7.05990665541834e-14, No Iterations 1
+smoothSolver:  Solving for k, Initial residual = 3.90946483656204e-07, Final residual = 5.58492407735049e-14, No Iterations 1
+ExecutionTime = 122.886997 s  ClockTime = 124 s
+Time = 0.005s
+diagonal:  Solving for rho, Initial residual = 0, Final residual = 0, No Iterations 0
+smoothSolver:  Solving for Ux, Initial residual = 4.52925899718814e-06, Final residual = 1.90977104747176e-18, No Iterations 1
+smoothSolver:  Solving for Uy, Initial residual = 3.26315021756175e-06, Final residual = 1.81662011023709e-18, No Iterations 1
+smoothSolver:  Solving for Uz, Initial residual = 4.26563341174192e-05, Final residual = 1.0744446166156e-14, No Iterations 1
+smoothSolver:  Solving for e, Initial residual = 2.45457232057563e-06, Final residual = 4.36605548439229e-15, No Iterations 1
+smoothSolver:  Solving for omega, Initial residual = 3.90038781414179e-07, Final residual = 7.05888520762255e-14, No Iterations 1
+smoothSolver:  Solving for k, Initial residual = 3.90896675844235e-07, Final residual = 5.58068644997468e-14, No Iterations 1
+ExecutionTime = 122.933499 s  ClockTime = 124 s
+--- function objects ---
+cases/SHOCK_SST_smoke/postProcessing/residuals/0/residuals.dat
+cases/SHOCK_SST_smoke/postProcessing/jetInletFlow/0/surfaceFieldValue.dat
+cases/SHOCK_SST_smoke/postProcessing/inflowFlow/0/surfaceFieldValue.dat
+cases/SHOCK_SST_smoke/postProcessing/outletFlow/0/surfaceFieldValue.dat
+cases/SHOCK_SST_smoke/postProcessing/farFieldFlow/0/surfaceFieldValue.dat

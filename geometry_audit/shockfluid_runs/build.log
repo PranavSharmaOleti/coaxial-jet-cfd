@@ -1,0 +1,13 @@
+BUILD_DICTIONARIES_OK
+CHECKMESH_EXIT=0
+    Max skewness = 0.330796465394497 OK.
+    Cell determinant (wellposedness) : minimum: 0.228723276733921 average: 2.18205337381385
+    Cell determinant check OK.
+    Concave cell check OK.
+    Face interpolation weight : minimum: 0.0871752246827712 average: 0.491646728164398
+    Face interpolation weight check OK.
+    Face volume ratio : minimum: 0.072935964877643 average: 0.945707075483387
+    Face volume ratio check OK.
+    faces with interpolation weights (0..1)  < 0.05        : 0
+    faces with volume ratio of neighbour cells < 0.01      : 0
+    faces on cells with determinant < 0.001                : 0

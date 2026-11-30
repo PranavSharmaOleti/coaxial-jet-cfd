@@ -8,6 +8,8 @@ IIT Kanpur coaxial jet facility. Primary jet Mach 1.4 (under-expanded at several
 
 **Important framing:** the paper is purely experimental — there is no CFD, no mesh, no numerical method in it. We are building our own simulation and validating against their measurements. The goal is a defensible, documented reconstruction, not a contour plot.
 
+> **Current plan of record:** `07_execution_plan_v7.md` (shockFluid + kOmegaSST) and `08_smc017_lookup.md`. Earlier `fluid`/NACA-based plans are historical only. The production case is the **exit-plane wedge C0 jet** solved with `shockFluid` + `kOmegaSST`. The nozzle-resolved/snappy/wall-function route, the older C1/C2–C5 sequence, and all earlier `fluid`/NACA-based cases are historical only. `geometry_audit/PLAYBOOK.md` records the retired mesh route; `geometry_audit/shockfluid_runs/` contains the current build/smoke/run scripts.
+
 ## Index
 
 | File | Content |
@@ -18,6 +20,10 @@ IIT Kanpur coaxial jet facility. Primary jet Mach 1.4 (under-expanded at several
 | `04_numerical_plan.md` | Solver, turbulence, BCs, mesh strategy, case sequence |
 | `05_validation_targets.md` | L*c targets, digitization plan |
 | `06_unknowns_and_research.md` | Open gaps, research trail, questions for the professor |
+| `07_execution_plan_v7.md` | **Current plan of record** — shockFluid + SST exit-plane C0 jet, gate evidence |
+| `08_smc017_lookup.md` | **Current data lookup** — supplied values, checksums, derived BC numbers |
+| `geometry_audit/PLAYBOOK.md` | Retired nozzle-resolved mesh route; rules that still apply |
+| `geometry_audit/shockfluid_runs/` | Final shockFluid+SST build, smoke, and run scripts |
 | `Papers/` | Source papers (gitignored; local only) |
 | `tools/` | Isentropic calculator, blockMesh generator |
 | `2_cases/C1/` | OpenFOAM case skeleton (laminar, exit-plane inlets) |
