@@ -1,0 +1,4 @@
+config,final_imbalance_pct,jet_flow,final_peak_Ma,max_p_Pa,supersonic_core_end_m
+BASE_IDEAL,1.4989,-0.033302,1.7807,124006.32,1.0414
+UND_150,0.7248,-0.050315,2.4489,158611.15,1.4580
+UND_200,0.1654,-0.067086,2.8744,215859.09,1.9253

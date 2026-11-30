@@ -1,6 +1,6 @@
 # SMC017 wedge mesh — verified playbook
 
-Source of truth: `../07_execution_plan_v7.md` (shockFluid + SST) and `../08_smc017_lookup.md`. The nozzle-resolved route below is retired.
+Source of truth: `../07_execution_plan_v8.md` (shockFluid + SST) and `../08_smc017_lookup.md`. The nozzle-resolved route below is retired.
 This playbook is only the executable checklist for section 3 of that plan.
 
 ## Non-negotiables before any generated script is handed over
