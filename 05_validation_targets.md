@@ -1,5 +1,8 @@
 # 5. Validation targets
 
+> **Historical context only.** Production execution follows `07_execution_plan.md` v5 (exit-plane C0 wedge). Do not use this file to set case inputs.
+
+
 ## 5.1 Reported L*c (headline, Us/Up = 0.94)
 
 | Config | Description | Reported L*c/Dp |

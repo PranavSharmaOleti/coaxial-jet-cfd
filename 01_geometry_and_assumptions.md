@@ -1,5 +1,8 @@
 # 1. Reconstructed geometry and assumption log
 
+> **Historical context only.** Production execution follows `07_execution_plan.md` v5 (exit-plane C0 wedge). Do not use this file to set case inputs.
+
+
 Source: paper Sec. II.B (experimental model) + Fig. 1. All dimensions in mm unless noted. Dp = 11.24 mm is the reference length scale (x* = x/Dp).
 
 ## 1.1 Known dimensions (from the paper)

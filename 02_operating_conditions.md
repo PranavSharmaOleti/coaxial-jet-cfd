@@ -1,5 +1,8 @@
 # 2. Operating conditions (Table I + derived)
 
+> **Historical context only.** Production execution follows `07_execution_plan.md` v5 (exit-plane C0 wedge). Do not use this file to set case inputs.
+
+
 Source: paper Table I. Ambient: pa = 1 atm, T∞ = T0 = 300 K (cold jet; paper discusses hot jets in literature but present jets are cold; T0 not stated — assumption). γ = 1.4, R = 287 J/kgK. Isentropic relations used for derived columns; Sutherland for μ.
 
 ## 2.1 Table I (as reported)

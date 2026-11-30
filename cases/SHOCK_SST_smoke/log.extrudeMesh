@@ -1,0 +1,254 @@
+/*---------------------------------------------------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+Build  : 13-cde978a97c93
+Exec   : extrudeMesh -case cases/SHOCK_SST
+Date   : Nov 30 2026
+Time   : 19:40:31
+Host   : "omarchy"
+PID    : 1219577
+I/O    : uncollated
+Case   : cases/SHOCK_SST
+nProcs : 1
+sigFpe : Enabling floating point exception trapping (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Reading "extrudeMeshDict"
+
+Selecting extrudeModel wedge
+Extruding from patch using model wedge
+Collapsing edges < 0.0001 of bounding box
+
+Extruding patches 1(front) on mesh "/home/sankara/Projects/coaxial-jet-cfd/cases/SHOCK_SST"
+
+Create mesh for time = 0
+
+Adding overall 0 processor patches.
+Moving mesh to layer0 points since differ from original points - this can happen for wedge extrusions.
+
+Mesh bounding box : (0 0 -0.0664759463447721) (2.032 1.52254948969075 0.0664759463447721)
+        with span : (2.032 1.52254948969075 0.132951892689544)
+Merge distance    : 1.32951892689544e-05
+
+Collapsing edges < 1.32951892689544e-05 ...
+
+Merging edge (0 12261) since length 0 << 1.32951892689544e-05
+Merging edge (1 12262) since length 0 << 1.32951892689544e-05
+Merging edge (26 12287) since length 0 << 1.32951892689544e-05
+Merging edge (39 12300) since length 0 << 1.32951892689544e-05
+Merging edge (52 12313) since length 0 << 1.32951892689544e-05
+Merging edge (65 12326) since length 0 << 1.32951892689544e-05
+Merging edge (78 12339) since length 0 << 1.32951892689544e-05
+Merging edge (91 12352) since length 0 << 1.32951892689544e-05
+Merging edge (104 12365) since length 0 << 1.32951892689544e-05
+Merging edge (117 12378) since length 0 << 1.32951892689544e-05
+Merging edge (130 12391) since length 0 << 1.32951892689544e-05
+Merging edge (143 12404) since length 0 << 1.32951892689544e-05
+Merging edge (156 12417) since length 0 << 1.32951892689544e-05
+Merging edge (169 12430) since length 0 << 1.32951892689544e-05
+Merging edge (182 12443) since length 0 << 1.32951892689544e-05
+Merging edge (195 12456) since length 0 << 1.32951892689544e-05
+Merging edge (208 12469) since length 0 << 1.32951892689544e-05
+Merging edge (221 12482) since length 0 << 1.32951892689544e-05
+Merging edge (234 12495) since length 0 << 1.32951892689544e-05
+Merging edge (247 12508) since length 0 << 1.32951892689544e-05
+Merging edge (260 12521) since length 0 << 1.32951892689544e-05
+Merging edge (273 12534) since length 0 << 1.32951892689544e-05
+Merging edge (286 12547) since length 0 << 1.32951892689544e-05
+Merging edge (299 12560) since length 0 << 1.32951892689544e-05
+Merging edge (312 12573) since length 0 << 1.32951892689544e-05
+Merging edge (325 12586) since length 0 << 1.32951892689544e-05
+Merging edge (338 12599) since length 0 << 1.32951892689544e-05
+Merging edge (351 12612) since length 0 << 1.32951892689544e-05
+Merging edge (364 12625) since length 0 << 1.32951892689544e-05
+Merging edge (377 12638) since length 0 << 1.32951892689544e-05
+Merging edge (390 12651) since length 0 << 1.32951892689544e-05
+Merging edge (403 12664) since length 0 << 1.32951892689544e-05
+Merging edge (416 12677) since length 0 << 1.32951892689544e-05
+Merging edge (429 12690) since length 0 << 1.32951892689544e-05
+Merging edge (442 12703) since length 0 << 1.32951892689544e-05
+Merging edge (455 12716) since length 0 << 1.32951892689544e-05
+Merging edge (468 12729) since length 0 << 1.32951892689544e-05
+Merging edge (481 12742) since length 0 << 1.32951892689544e-05
+Merging edge (494 12755) since length 0 << 1.32951892689544e-05
+Merging edge (507 12768) since length 0 << 1.32951892689544e-05
+Merging edge (520 12781) since length 0 << 1.32951892689544e-05
+Merging edge (533 12794) since length 0 << 1.32951892689544e-05
+Merging edge (546 12807) since length 0 << 1.32951892689544e-05
+Merging edge (559 12820) since length 0 << 1.32951892689544e-05
+Merging edge (572 12833) since length 0 << 1.32951892689544e-05
+Merging edge (585 12846) since length 0 << 1.32951892689544e-05
+Merging edge (598 12859) since length 0 << 1.32951892689544e-05
+Merging edge (611 12872) since length 0 << 1.32951892689544e-05
+Merging edge (624 12885) since length 0 << 1.32951892689544e-05
+Merging edge (637 12898) since length 0 << 1.32951892689544e-05
+Merging edge (650 12911) since length 0 << 1.32951892689544e-05
+Merging edge (663 12924) since length 0 << 1.32951892689544e-05
+Merging edge (676 12937) since length 0 << 1.32951892689544e-05
+Merging edge (689 12950) since length 0 << 1.32951892689544e-05
+Merging edge (702 12963) since length 0 << 1.32951892689544e-05
+Merging edge (715 12976) since length 0 << 1.32951892689544e-05
+Merging edge (728 12989) since length 0 << 1.32951892689544e-05
+Merging edge (741 13002) since length 0 << 1.32951892689544e-05
+Merging edge (754 13015) since length 0 << 1.32951892689544e-05
+Merging edge (767 13028) since length 0 << 1.32951892689544e-05
+Merging edge (780 13041) since length 0 << 1.32951892689544e-05
+Merging edge (793 13054) since length 0 << 1.32951892689544e-05
+Merging edge (806 13067) since length 0 << 1.32951892689544e-05
+Merging edge (819 13080) since length 0 << 1.32951892689544e-05
+Merging edge (832 13093) since length 0 << 1.32951892689544e-05
+Merging edge (845 13106) since length 0 << 1.32951892689544e-05
+Merging edge (858 13119) since length 0 << 1.32951892689544e-05
+Merging edge (871 13132) since length 0 << 1.32951892689544e-05
+Merging edge (884 13145) since length 0 << 1.32951892689544e-05
+Merging edge (897 13158) since length 0 << 1.32951892689544e-05
+Merging edge (910 13171) since length 0 << 1.32951892689544e-05
+Merging edge (923 13184) since length 0 << 1.32951892689544e-05
+Merging edge (936 13197) since length 0 << 1.32951892689544e-05
+Merging edge (949 13210) since length 0 << 1.32951892689544e-05
+Merging edge (962 13223) since length 0 << 1.32951892689544e-05
+Merging edge (975 13236) since length 0 << 1.32951892689544e-05
+Merging edge (988 13249) since length 0 << 1.32951892689544e-05
+Merging edge (1001 13262) since length 0 << 1.32951892689544e-05
+Merging edge (1014 13275) since length 0 << 1.32951892689544e-05
+Merging edge (1027 13288) since length 0 << 1.32951892689544e-05
+Merging edge (1040 13301) since length 0 << 1.32951892689544e-05
+Merging edge (1053 13314) since length 0 << 1.32951892689544e-05
+Merging edge (1066 13327) since length 0 << 1.32951892689544e-05
+Merging edge (1079 13340) since length 0 << 1.32951892689544e-05
+Merging edge (1092 13353) since length 0 << 1.32951892689544e-05
+Merging edge (1105 13366) since length 0 << 1.32951892689544e-05
+Merging edge (1118 13379) since length 0 << 1.32951892689544e-05
+Merging edge (1131 13392) since length 0 << 1.32951892689544e-05
+Merging edge (1144 13405) since length 0 << 1.32951892689544e-05
+Merging edge (1157 13418) since length 0 << 1.32951892689544e-05
+Merging edge (1170 13431) since length 0 << 1.32951892689544e-05
+Merging edge (1183 13444) since length 0 << 1.32951892689544e-05
+Merging edge (1196 13457) since length 0 << 1.32951892689544e-05
+Merging edge (1209 13470) since length 0 << 1.32951892689544e-05
+Merging edge (1222 13483) since length 0 << 1.32951892689544e-05
+Merging edge (1235 13496) since length 0 << 1.32951892689544e-05
+Merging edge (1248 13509) since length 0 << 1.32951892689544e-05
+Merging edge (1261 13522) since length 0 << 1.32951892689544e-05
+Merging edge (1274 13535) since length 0 << 1.32951892689544e-05
+Merging edge (1287 13548) since length 0 << 1.32951892689544e-05
+Merging edge (1300 13561) since length 0 << 1.32951892689544e-05
+Merging edge (1313 13574) since length 0 << 1.32951892689544e-05
+Merging edge (1326 13587) since length 0 << 1.32951892689544e-05
+Merging edge (1339 13600) since length 0 << 1.32951892689544e-05
+Merging edge (1352 13613) since length 0 << 1.32951892689544e-05
+Merging edge (1365 13626) since length 0 << 1.32951892689544e-05
+Merging edge (1378 13639) since length 0 << 1.32951892689544e-05
+Merging edge (1391 13652) since length 0 << 1.32951892689544e-05
+Merging edge (1404 13665) since length 0 << 1.32951892689544e-05
+Merging edge (1417 13678) since length 0 << 1.32951892689544e-05
+Merging edge (1430 13691) since length 0 << 1.32951892689544e-05
+Merging edge (1443 13704) since length 0 << 1.32951892689544e-05
+Merging edge (1456 13717) since length 0 << 1.32951892689544e-05
+Merging edge (1469 13730) since length 0 << 1.32951892689544e-05
+Merging edge (1482 13743) since length 0 << 1.32951892689544e-05
+Merging edge (1495 13756) since length 0 << 1.32951892689544e-05
+Merging edge (1508 13769) since length 0 << 1.32951892689544e-05
+Merging edge (1521 13782) since length 0 << 1.32951892689544e-05
+Merging edge (1534 13795) since length 0 << 1.32951892689544e-05
+Merging edge (1547 13808) since length 0 << 1.32951892689544e-05
+Merging edge (1560 13821) since length 0 << 1.32951892689544e-05
+Merging edge (1573 13834) since length 0 << 1.32951892689544e-05
+Merging edge (1586 13847) since length 0 << 1.32951892689544e-05
+Merging edge (1599 13860) since length 0 << 1.32951892689544e-05
+Merging edge (1612 13873) since length 0 << 1.32951892689544e-05
+Merging edge (1625 13886) since length 0 << 1.32951892689544e-05
+Merging edge (1638 13899) since length 0 << 1.32951892689544e-05
+Merging edge (1651 13912) since length 0 << 1.32951892689544e-05
+Merging edge (1664 13925) since length 0 << 1.32951892689544e-05
+Merging edge (1677 13938) since length 0 << 1.32951892689544e-05
+Merging edge (1690 13951) since length 0 << 1.32951892689544e-05
+Merging edge (1703 13964) since length 0 << 1.32951892689544e-05
+Merging edge (1716 13977) since length 0 << 1.32951892689544e-05
+Merging edge (1729 13990) since length 0 << 1.32951892689544e-05
+Merging edge (1742 14003) since length 0 << 1.32951892689544e-05
+Merging edge (1755 14016) since length 0 << 1.32951892689544e-05
+Merging edge (1768 14029) since length 0 << 1.32951892689544e-05
+Merging edge (1781 14042) since length 0 << 1.32951892689544e-05
+Merging edge (1794 14055) since length 0 << 1.32951892689544e-05
+Merging edge (1807 14068) since length 0 << 1.32951892689544e-05
+Merging edge (1820 14081) since length 0 << 1.32951892689544e-05
+Merging edge (1833 14094) since length 0 << 1.32951892689544e-05
+Merging edge (1846 14107) since length 0 << 1.32951892689544e-05
+Merging edge (1859 14120) since length 0 << 1.32951892689544e-05
+Merging edge (1872 14133) since length 0 << 1.32951892689544e-05
+Merging edge (1885 14146) since length 0 << 1.32951892689544e-05
+Merging edge (1898 14159) since length 0 << 1.32951892689544e-05
+Merging edge (1911 14172) since length 0 << 1.32951892689544e-05
+Merging edge (1924 14185) since length 0 << 1.32951892689544e-05
+Merging edge (1937 14198) since length 0 << 1.32951892689544e-05
+Merging edge (1950 14211) since length 0 << 1.32951892689544e-05
+Merging edge (1963 14224) since length 0 << 1.32951892689544e-05
+Merging edge (1976 14237) since length 0 << 1.32951892689544e-05
+Merging edge (1989 14250) since length 0 << 1.32951892689544e-05
+Merging edge (2002 14263) since length 0 << 1.32951892689544e-05
+Merging edge (2015 14276) since length 0 << 1.32951892689544e-05
+Merging edge (2028 14289) since length 0 << 1.32951892689544e-05
+Merging edge (2041 14302) since length 0 << 1.32951892689544e-05
+Merging edge (2054 14315) since length 0 << 1.32951892689544e-05
+Merging edge (2067 14328) since length 0 << 1.32951892689544e-05
+Merging edge (2080 14341) since length 0 << 1.32951892689544e-05
+Merging edge (2093 14354) since length 0 << 1.32951892689544e-05
+Merging edge (2106 14367) since length 0 << 1.32951892689544e-05
+Merging edge (2119 14380) since length 0 << 1.32951892689544e-05
+Merging edge (2132 14393) since length 0 << 1.32951892689544e-05
+Merging edge (2145 14406) since length 0 << 1.32951892689544e-05
+Merging edge (2158 14419) since length 0 << 1.32951892689544e-05
+Merging edge (2171 14432) since length 0 << 1.32951892689544e-05
+Merging edge (2184 14445) since length 0 << 1.32951892689544e-05
+Merging edge (2197 14458) since length 0 << 1.32951892689544e-05
+Merging edge (2210 14471) since length 0 << 1.32951892689544e-05
+Merging edge (2223 14484) since length 0 << 1.32951892689544e-05
+Merging edge (2236 14497) since length 0 << 1.32951892689544e-05
+Merging edge (2249 14510) since length 0 << 1.32951892689544e-05
+Merging edge (2262 14523) since length 0 << 1.32951892689544e-05
+Merging edge (2275 14536) since length 0 << 1.32951892689544e-05
+Merging edge (2288 14549) since length 0 << 1.32951892689544e-05
+Merging edge (2301 14562) since length 0 << 1.32951892689544e-05
+Merging edge (2314 14575) since length 0 << 1.32951892689544e-05
+Merging edge (2327 14588) since length 0 << 1.32951892689544e-05
+Merging edge (2340 14601) since length 0 << 1.32951892689544e-05
+Merging edge (2353 14614) since length 0 << 1.32951892689544e-05
+Merging edge (2366 14627) since length 0 << 1.32951892689544e-05
+Merging edge (2379 14640) since length 0 << 1.32951892689544e-05
+Merging edge (2392 14653) since length 0 << 1.32951892689544e-05
+Merging edge (2405 14666) since length 0 << 1.32951892689544e-05
+Merging edge (2418 14679) since length 0 << 1.32951892689544e-05
+Merging edge (2431 14692) since length 0 << 1.32951892689544e-05
+Merging edge (2444 14705) since length 0 << 1.32951892689544e-05
+Merging edge (2457 14718) since length 0 << 1.32951892689544e-05
+Merging edge (2470 14731) since length 0 << 1.32951892689544e-05
+Merging edge (2483 14744) since length 0 << 1.32951892689544e-05
+Merging edge (2496 14757) since length 0 << 1.32951892689544e-05
+Merging edge (2509 14770) since length 0 << 1.32951892689544e-05
+Merging edge (2522 14783) since length 0 << 1.32951892689544e-05
+Merging edge (2535 14796) since length 0 << 1.32951892689544e-05
+Merging edge (2548 14809) since length 0 << 1.32951892689544e-05
+Merging edge (2561 14822) since length 0 << 1.32951892689544e-05
+Merging edge (2574 14835) since length 0 << 1.32951892689544e-05
+Merging edge (2587 14848) since length 0 << 1.32951892689544e-05
+Merging edge (2600 14861) since length 0 << 1.32951892689544e-05
+            Uncollapsed edges = 0 / 60781
+    Number of points : 24522
+    Not visited      : 0
+    Not collapsed    : 24120
+    Collapsed        : 402
+
+Collapsing 0 cells
+Writing mesh to "constant/region0"
+
+End
+

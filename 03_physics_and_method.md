@@ -1,5 +1,8 @@
 # 3. Physics the experiment relies on (what our CFD must capture)
 
+> **Historical context only.** Production execution follows `07_execution_plan.md` v5 (exit-plane C0 wedge). Do not use this file to set case inputs.
+
+
 ## 3.0 Theory from the provided papers (Papamoschou et al.)
 
 **Mach wave elimination (Papamoschou 1997):** For a primary jet at Mach Mp enveloped by a secondary flow at Mach Ms, Mach wave radiation is eliminated when both convective Mach numbers are subsonic: Mcps < 1 (primary–secondary) and Mcs∞ < 1 (secondary–ambient). The paper derives relations between Ms, Ts/T∞, and Us/Up satisfying these. Present study: Mcps < 1 always; Mcs∞ < 1 only for Us/Up ≤ 0.85 → tabs less effective for Us/Up ≥ 0.91.

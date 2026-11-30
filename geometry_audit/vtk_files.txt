@@ -1,0 +1,5 @@
+openfoam-case/postProcessing/checkMesh/constant/meshQualityFaces.vtk
+openfoam-case/postProcessing/checkMesh/constant/skewFaces.vtk
+openfoam-case/postProcessing/checkMesh/constant/twoInternalFacesCells.vtk
+openfoam-case/postProcessing/checkMesh/constant/underdeterminedCells.vtk
+openfoam-case/postProcessing/.gitkeep

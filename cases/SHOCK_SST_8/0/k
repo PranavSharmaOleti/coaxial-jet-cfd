@@ -1,0 +1,47 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+  =========                 |
+  \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox
+   \\    /   O peration     | Website:  https://openfoam.org
+    \\  /    A nd           | Version:  13
+     \\/     M anipulation  |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    format      ascii;
+    class       volScalarField;
+    object      k;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+dimensions      [0 2 -2 0 0 0 0];
+
+internalField   uniform 6.965e-03;
+
+boundaryField
+{
+    jet-inlet
+    {
+        type            fixedValue;
+        value           uniform 334.3;
+    }
+    inflow
+    {
+        type            fixedValue;
+        value           uniform 6.965e-03;
+    }
+    farField
+    {
+        type            inletOutlet;
+        inletValue      uniform 6.965e-03;
+        value           uniform 6.965e-03;
+    }
+    outlet
+    {
+        type            inletOutlet;
+        inletValue      uniform 6.965e-03;
+        value           uniform 6.965e-03;
+    }
+    #includeEtc "caseDicts/setConstraintTypes"
+}
+
+// ************************************************************************* //

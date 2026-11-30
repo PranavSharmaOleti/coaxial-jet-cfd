@@ -46,12 +46,16 @@ Rationale: supersonic jet inlet fixes full state; subsonic ambient inflow avoids
 
 ## 4. Execution and gates
 
-Scripts: `geometry_audit/shockfluid_runs/phase1_build.sh`, `phase2_smoke.sh`, `phase3_full.sh`, `phase4_continue.sh`, `phase5_lts.sh`. All edits are copy-and-assert; all solver runs use exactly 2 MPI ranks.
+Scripts: `geometry_audit/shockfluid_runs/phase1_build.sh`, `phase2_smoke.sh`, `phase3_full.sh`, `phase4_continue.sh`, `phase5_lts.sh`, `phase7_8rank.sh`. All edits are copy-and-assert. All solver runs use MPI; the final reproducibility run uses exactly 8 ranks via `mpirun -np 8 --map-by :OVERSUBSCRIBE`.
 
 1. Gate 0 — build: `checkMesh` exit 0, max skewness 0.3308, min determinant 0.2287, no failed checks.
 2. Gate 1 — smoke: clean completion on 2 ranks, `kOmegaSST` and `Using LTS` active.
 3. Gate 2 — development: `maxDeltaT` raised from donor 2e-08 to 1e-06 as LTS time control only; 50,000 iterations (`endTime 0.5` label). Jet crosses the domain; mass imbalance 0.20%; jetInletFlow -0.03330 kg/s; outletFlow +0.42338; farFieldFlow +0.02205.
 4. Gate 3 — field audit: p 75.6–127.4 kPa (processor0), 97.8–99.3 kPa (processor1); T 288.9–591.4 K; rho 0.543–1.196; Ux -0.71–797.5 m/s; k max 1.19e4; omega max 5.59e5; nut max 0.61. No NaN, no fatal, no limiter (no `fvConstraints` in this route).
+
+5. Gate 4 — 8-rank reproducibility: `cases/SHOCK_SST_8` was run to the same 0.5 label using exactly 8 MPI ranks. jetInletFlow -0.03330 kg/s; outletFlow +0.42338; farFieldFlow +0.02206; final-sample mass imbalance 0.198%. The 2-rank and 8-rank final samples differ by ~0.002% imbalance, but later review showed the 50k far-field flux still oscillated by ~0.39 kg/s over the last 20% of the run.
+
+6. Gate 5 — extended 100k run: a clean 8-rank run (`cases/SHOCK_SST_8_100k`) was completed to label 1.0. The far-field/outlet oscillations largely settled (last-5% swings 0.0015 / 0.0026 kg/s), but the final imbalance remained **1.5%** (0.0067 kg/s net), above the 0.5% acceptance criterion. No fatal or NaN occurred. Therefore the flow structure is numerically reproducible, but the case is **not fully converged by the mass-balance gate**. It may be reported as verification-grade evidence of jet structure, not as a converged accepted baseline.
 
 Important: with `localEuler`, the `Time` label is not physical time. The reported 0.5 label is 50,000 pseudo-time iterations; do not interpret it as 0.5 s of physical elapsed time.
 

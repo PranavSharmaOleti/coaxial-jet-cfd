@@ -4,6 +4,13 @@
 **/[1-9][0-9]*/
 **/postProcessing/
 **/dynamicCode/
+**/processor*/
+**/log.*
+**/run.pid
+**/run_*.pid
+!**/log.checkMesh
+!**/log.blockMesh
+!**/log.extrudeMesh
 
 # Papers and large binaries
 **/*.pdf

@@ -1,5 +1,8 @@
 # 6. Unknowns, research trail, and questions for the professor
 
+> **Historical context only.** Production execution follows `07_execution_plan.md` v5 (exit-plane C0 wedge). Do not use this file to set case inputs.
+
+
 ## 6.1 Open geometry unknowns (see 01 for full list)
 
 - Convergent/divergent half-angles and axial lengths of the primary C-D nozzle.

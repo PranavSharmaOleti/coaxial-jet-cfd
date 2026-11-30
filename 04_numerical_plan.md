@@ -1,5 +1,8 @@
 # 4. Numerical plan (prep — no run yet)
 
+> **Historical context only.** Production execution follows `07_execution_plan.md` v5 (exit-plane C0 wedge). Do not use this file to set case inputs.
+
+
 ## 4.1 Solver
 
 - **rhoCentralFoam** (density-based, OpenFOAM): shock-capturing via central-upwind (Kurganov) scheme. Appropriate for supersonic flows with shocks. Alternative: sonicFoam (pressure-based) — less suited to strong shocks; avoid.
