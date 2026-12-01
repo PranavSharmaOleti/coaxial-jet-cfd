@@ -147,6 +147,23 @@ body { margin: 0; }
   color: #444;
 }
 
+.conventions {
+  margin: 4mm 0 7mm 0;
+  padding: 5mm 6mm;
+  background: #f7f9fb;
+  border-left: 1.5mm solid #1f4e79;
+}
+
+.conventions ol { margin: 2mm 0 0 0; padding-left: 6mm; }
+
+.table-index {
+  font-size: 9pt;
+  columns: 2;
+  column-gap: 10mm;
+}
+
+.table-index li { break-inside: avoid; margin-bottom: 1.5mm; }
+
 .nomenclature {
   width: 100%;
   border-collapse: collapse;
@@ -316,13 +333,13 @@ a { color: #1f4e79; }
 """
 
 ABSTRACT = """
-The report documents a reproducible numerical investigation of an exit-plane supersonic jet using OpenFOAM Foundation v13.
-A density-based shockFluid solver with SST k-omega turbulence and localEuler local time stepping was used after pressure-based steady-state approaches proved numerically unstable.
-Three configurations were built on the same mesh and numerical settings: an ideally expanded SMC017-derived baseline, a moderately underexpanded case at 150 kPa exit pressure, and a strongly underexpanded case at 200 kPa exit pressure.
-All final solver runs used exactly eight MPI ranks and 100000 LTS iterations.
-The results compare jet mass flow, centreline Mach number, shock-cell locations, supersonic core length, pressure and temperature ranges, and mass-balance behaviour.
-The underexpanded cases show the expected expansion fan, Mach overshoot, shock-cell train, and increased supersonic core length.
-The work is verified numerically and is explicitly not a physical validation.
+This report presents a reproducible numerical verification of an idealised exit-plane supersonic jet and a comparative study of two derived underexpanded configurations.
+The investigation uses OpenFOAM Foundation v13 with the density-based shockFluid solver, SST k-omega turbulence closure, and localEuler local time stepping.
+The pressure-based steady formulation was investigated first but was rejected following repeated limiter saturation and pressure-correction failure.
+Three configurations were executed on an identical mesh and numerical framework with exactly eight MPI ranks and 100000 LTS iterations: the supplied ideally expanded SMC017-derived baseline and two underexpanded sensitivity cases at exit static pressures of 150 kPa and 200 kPa.
+The methodology separates solver output, derived quantities, and interpretation. Jet mass flow, centreline Mach number, shock-cell locations, supersonic core length, field ranges, and mass-balance behaviour are compared using documented post-processing procedures.
+Both underexpanded cases reproduce the expected expansion fan, Mach overshoot, compression train, and extended supersonic core. The strongest case also has the lowest final mass imbalance.
+The study is verified numerically and is explicitly not a physical validation or a claim of full convergence under the strict sustained mass-balance gate.
 """
 
 NOMENCLATURE = [
@@ -357,8 +374,8 @@ def build_cover() -> str:
     return f"""
     <section class="cover">
       <div class="cover-kicker">CFD verification and configuration study</div>
-      <div class="cover-title">Numerical Investigation of Supersonic Exit-Plane Jets</div>
-      <div class="cover-subtitle">Configuration, verification, and underexpansion comparison</div>
+      <div class="cover-title">Numerical Verification and Underexpansion Comparison of an Exit-Plane Supersonic Jet</div>
+      <div class="cover-subtitle">Formal technical report with post-processing methodology</div>
       <div class="cover-rule"></div>
       <table class="cover-meta">{rows}</table>
       <div class="cover-note">
@@ -370,7 +387,7 @@ def build_cover() -> str:
     """
 
 
-def build_front_matter(toc: str, image_alts: list[str]) -> str:
+def build_front_matter(toc: str, image_alts: list[str], table_captions: list[tuple[str, str]]) -> str:
     keywords = "supersonic jet, underexpanded jet, OpenFOAM, shockFluid, SST k-omega, shock cells, numerical verification"
     nom_rows = "".join(
         f"<tr><td>{html.escape(sym)}</td><td>{html.escape(desc)}</td></tr>"
@@ -380,11 +397,29 @@ def build_front_matter(toc: str, image_alts: list[str]) -> str:
         f"<li>Figure {i}. {html.escape(alt)}</li>"
         for i, alt in enumerate(image_alts, start=1)
     )
+    table_items = "".join(
+        f"<li>Table {num}. {html.escape(caption)}</li>"
+        for num, caption in table_captions
+    )
     return f"""
     <section class="abstract">
       <h2>Abstract</h2>
       <p>{ABSTRACT.strip()}</p>
       <p class="keywords"><strong>Keywords:</strong> {keywords}</p>
+    </section>
+
+    <section class="conventions">
+      <h2>Documentation conventions</h2>
+      <p>
+        This report follows a formal technical-documentation convention with numbered evidence classes, explicit method description, tabulated results, and Oxford-style numbered references.
+        Claims are separated into verified solver evidence, derived post-processing quantities, and interpretation.
+      </p>
+      <ol>
+        <li>Source-verified inputs and official tutorial provenance are cited in the text by numbered references.</li>
+        <li>Solver evidence consists of field files, function-object histories, and mesh/solver logs.</li>
+        <li>Derived quantities are computed only by the documented post-processing scripts.</li>
+        <li>Interpretation is confined to the discussion section and is bounded by the limitations section.</li>
+      </ol>
     </section>
 
     <h2>Nomenclature</h2>
@@ -401,6 +436,11 @@ def build_front_matter(toc: str, image_alts: list[str]) -> str:
     <section class="list-of-figures">
       <h2>List of figures</h2>
       <ol class="figure-index">{fig_items}</ol>
+    </section>
+
+    <section class="list-of-figures">
+      <h2>List of tables</h2>
+      <ol class="table-index">{table_items}</ol>
     </section>
     """
 
@@ -436,16 +476,17 @@ def convert_markdown(md_text: str) -> tuple[str, str, list[str]]:
 
 def build_html(md_text: str) -> str:
     body, toc, alts = convert_markdown(md_text)
+    table_captions = re.findall(r"^Table\s+(\d+)\.\s+(.+)$", md_text, flags=re.M)
     return f"""<!DOCTYPE html>
 <html>
 <head>
 <meta charset="utf-8">
-<title>SMC017 Supersonic Jet Technical Report</title>
+<title>SMC017 Supersonic Jet — Technical Report</title>
 <style>{CSS}</style>
 </head>
 <body>
 {build_cover()}
-{build_front_matter(toc, alts)}
+{build_front_matter(toc, alts, table_captions)}
 <main>
 {body}
 </main>
